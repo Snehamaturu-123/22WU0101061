@@ -1,0 +1,6 @@
+flask==2.3.2
+geoip2==4.8.0
+maxminddb==2.5.2
+ua-parser==0.18.0
+python-dotenv==1.0.1
+requests==2.31.0

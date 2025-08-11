@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+urls.db
+GeoLite2-City.mmdb
+*.log
+.env
